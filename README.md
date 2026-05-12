@@ -6,7 +6,7 @@ This project is an HR Analytics Dashboard developed using Microsoft Power BI. Th
 
 The objective of this project is to help the HR department monitor employee attendance behavior and make data-driven decisions related to hybrid work policies, employee wellness, and office capacity planning.
 
----
+
 
 ## 📊 Dashboard Features
 
@@ -18,7 +18,7 @@ The objective of this project is to help the HR department monitor employee atte
 * KPI Cards for Quick Insights
 * Dynamic and User-Friendly Dashboard Design
 
----
+
 
 ## 🛠️ Tools & Technologies Used
 
@@ -28,7 +28,7 @@ The objective of this project is to help the HR department monitor employee atte
 * **Power Query**
 * **Data Cleaning & Transformation**
 
----
+
 
 ## 📈 Key KPIs
 
@@ -41,18 +41,14 @@ The dashboard includes the following KPIs:
 * WFH Count
 * Sick Leave Count
 
----
+
 
 ## 📷 Dashboard Preview
 
-> Add screenshots of your dashboard here.
-
-```md
-![Dashboard Screenshot](images/dashboard.png)
-```
+![image alt](https://github.com/ninad-hapase/HR-Analytics-Dashboard/blob/1ab00f42b832869f52138be1b896217cffd2369a/dashboard.png)
 
 
----
+
 
 ## 🔍 Business Problem
 
@@ -64,7 +60,7 @@ The HR team wanted to analyze employee attendance patterns to:
 * Optimize office space utilization
 * Support hybrid work model decisions
 
----
+
 
 ## ⚙️ Data Cleaning & Transformation
 
@@ -76,7 +72,7 @@ The following data preparation steps were performed:
 * Created calculated columns and measures using DAX
 * Built data model relationships
 
----
+
 
 ## 📌 Insights Generated
 
@@ -86,7 +82,7 @@ The following data preparation steps were performed:
 * Compared attendance percentages across different days and months
 * Generated HR-focused business insights using visual analytics
 
----
+
 
 ## 🧠 Skills Demonstrated
 
@@ -99,7 +95,7 @@ The following data preparation steps were performed:
 * Analytical Thinking
 * HR Data Analysis
 
----
+
 
 ## 🚀 How to Use
 
@@ -108,7 +104,7 @@ The following data preparation steps were performed:
 3. Refresh the dataset if required.
 4. Interact with filters and visuals to explore insights.
 
----
+
 
 ## 🎯 Project Outcome
 
@@ -120,7 +116,7 @@ This project helped strengthen practical skills in:
 * Business Problem Solving
 * Interactive Reporting
 
----
+
 
 ## 🙋‍♂️ Author
 
@@ -129,7 +125,7 @@ This project helped strengthen practical skills in:
 * Aspiring Data Analyst & Prompt Engineer
 * Skilled in Power BI, SQL, Excel, and Data Analytics
 
----
+
 
 ## ⭐ If you found this project useful
 
